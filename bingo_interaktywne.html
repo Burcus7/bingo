@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Bingo Interaktywne</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff7e6;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .bingo {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 5px;
+      max-width: 800px;
+    }
+    .cell {
+      border: 2px solid #333;
+      padding: 20px;
+      text-align: center;
+      font-size: 16px;
+      background: #ffd280;
+      cursor: pointer;
+      user-select: none;
+      transition: background 0.3s, text-decoration 0.3s;
+    }
+    .cell.clicked {
+      background: #ff704d;
+      color: white;
+      text-decoration: line-through;
+    }
+    .title {
+      grid-column: span 5;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="bingo">
+    <div class="title">🎉 Bingo 🎉</div>
+    <div class="cell">pizga mnie to</div>
+    <div class="cell">RADOSŁAAAAAAAW</div>
+    <div class="cell">ide siku</div>
+    <div class="cell">Radosław podaj pusheena, ale tego pluszowego</div>
+    <div class="cell">„stękanie” poprawianie</div>
+    <div class="cell">nie chce mi się</div>
+    <div class="cell">ON WIE</div>
+    <div class="cell">Radosław zrób picie</div>
+    <div class="cell">Radosław czy ty możesz przestać mnie straszyć</div>
+    <div class="cell">„spojrzysz na kota?”</div>
+    <div class="cell">„ojciec ogląda netflixa”</div>
+    <div class="cell">LAGI MAM</div>
+    <div class="cell">JEBANE PACKETLOSY</div>
+    <div class="cell">Miniusia ale nie zasłaniaj</div>
+    <div class="cell">Radek głodna jestem</div>
+    <div class="cell">„słodziak chrupiący chrupki”</div>
+    <div class="cell">Japidi</div>
+    <div class="cell">timing Boga</div>
+    <div class="cell">Miiiiiiś</div>
+    <div class="cell">demcia mówi po demciowemu</div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.cell').forEach(cell => {
+      cell.addEventListener('click', () => {
+        cell.classList.toggle('clicked');
+      });
+    });
+  </script>
+</body>
+</html>
